@@ -1,0 +1,9 @@
+{
+  "name": "mememe",
+  "subdomain": "meme.michels.world",
+  "tagline": "To Me, or not to Me, that's the Meme!",
+  "description": "Editor für Memes, Bildraster und Comic-Seiten – direkt im Browser zusammengebaut.",
+  "icon": "/android-chrome-192x192.png",
+  "version": "1.0.0",
+  "tags": ["meme", "bilder", "editor"]
+}
